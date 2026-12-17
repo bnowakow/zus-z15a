@@ -21,6 +21,10 @@ swift skills/fill-zus-z15/scripts/fill.swift --data private-data.example.json --
 
 If a profile key is unknown, the error lists the keys available in the selected data file.
 
+`make generate` runs the script for the only child in `private-data.json`. With several children, run `make generate CHILD=<key>`. `DATA` selects another data file and `ARGS` passes extra options, such as `ARGS=--refill`. It fills the periods already in the data file and does not read eZUS; follow "All certificates not yet filled" to update them first.
+
+`make install codex-claude-skills` links this skill into Claude Code and Codex. When the skill is used through that link, the project root is two levels above the resolved skill directory; run commands there.
+
 | Option | Behavior |
 | --- | --- |
 | `--child` | Required. Selects one child profile by key. |
