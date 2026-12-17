@@ -1,0 +1,27 @@
+# Dane prywatne (PESEL, konto, adres)
+/private-data.json
+/private-data.*.json
+!/private-data.example.json
+
+# Sekrety (logowanie do eZUS)
+.env
+.env.*
+!.env.sample
+
+# Eksporty z eZUS (dane o zwolnieniach lekarskich)
+/input/
+Wystawione zaswiadczenia lekarskie*
+
+# Wypełnione formularze
+/output/
+/Z-15-*.pdf
+
+# macOS i edytory
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Swift
+.build/

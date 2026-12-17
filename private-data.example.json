@@ -1,0 +1,87 @@
+{
+  "applicant": {
+    "pesel": "01234567897",
+    "birth_date": "",
+    "identity_document": "",
+    "first_name": "Żaneta",
+    "last_name": "Przykładowa",
+    "street": "Przykładowa",
+    "house_number": "12A",
+    "apartment_number": "3",
+    "postal_code": "00-000",
+    "city": "Łódź",
+    "country": "",
+    "phone": "+48 000 000 000"
+  },
+  "payer": {
+    "nip": "000-000-00-00",
+    "name": "Przykładowy płatnik"
+  },
+  "bank_account": "PL00 1234 5678 9012 3456 7890 1234",
+  "declarations": {
+    "household_member_can_provide_care": false,
+    "household_member_care_dates": "",
+    "lives_with_care_recipient": true,
+    "previous_payer_allowance": "yes",
+    "previous_payer_days": {
+      "children_under8_or_sick_under14": 0,
+      "sick_children_over14_or_family": 0,
+      "children_with_disability": 0
+    },
+    "previous_payer_expires": "31.12.2099"
+  },
+  "children": {
+    "child-1": {
+      "pesel": "00139900017",
+      "first_name": "Łucja",
+      "last_name": "Przykładowa",
+      "relationship": "córka",
+      "disability_certificate": false
+    },
+    "child-2": {
+      "pesel": "00139900024",
+      "first_name": "Mikołaj",
+      "last_name": "Przykładowy",
+      "relationship": "syn",
+      "disability_certificate": true,
+      "other_parent": {
+        "pesel": "00139900222",
+        "first_name": "Joanna",
+        "last_name": "Przykładowa"
+      }
+    },
+    "child-3": {
+      "pesel": "00139900031",
+      "first_name": "Staś",
+      "last_name": "Przykładowy",
+      "relationship": "syn",
+      "disability_certificate": null
+    }
+  },
+  "other_parent": {
+    "pesel": "00139900215",
+    "first_name": "Józef",
+    "last_name": "Przykładowy"
+  },
+  "date": "12.11.2099",
+  "claim": {
+    "periods": [
+      {
+        "from": "02.11.2099",
+        "to": "05.11.2099",
+        "certificate_number": "TEST 000001"
+      },
+      {
+        "from": "09.11.2099"
+      }
+    ],
+    "other_parent_allowance": {
+      "received": true,
+      "days": {
+        "children_under8_or_sick_under14": 7,
+        "sick_children_over14_or_family": 3,
+        "children_with_disability": 2
+      }
+    }
+  }
+}
